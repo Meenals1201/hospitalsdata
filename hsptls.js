@@ -89,6 +89,31 @@ let symptomsList3 = symptomList(hospital.patients[2].symptoms)
 
 //PART TWO
 
+function showPatients(hospitalDataArray){
+    let a = `<h1>
+    ${hospitalDataArray["hospital name"]}
+    </h1>`;
+
+    for(let i=0; i<hospitalDataArray.patients.length; i++){
+        a+= `<h2>
+        ${hospitalDataArray.patients[i].name}, ${hospitalDataArray.patients[i]["date of birth"]}</h2>`;
+        
+        a+= `<ul>`
+
+        for(let j=0; j<hospitalDataArray.patients[i].symptoms.length; j++){
+            a+= `<li>
+            ${hospitalDataArray.patients[i].symptoms[j]}
+            </li>`;
+        }
+
+        a+= `</ul>`;
+    }
+
+    return a;
+}
+
+let myPatientList = showPatients(hospital)
+console.log(myPatientList);
 
 
 
