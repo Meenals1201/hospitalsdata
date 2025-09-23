@@ -1,6 +1,7 @@
 console.log("This should be working");
 
-//The structure perceived for patients' record in the hospital
+//PART ONE
+//The structure perceived for patients' record in the hospital// 
 
 const hospital = {
         "hospital name":"Trillium Health Partners",
@@ -84,28 +85,25 @@ createNewElement("h2","pt300, John McGrath");
 createNewElement("h2","Date of birth: 1970-3-15");
 let symptomsList3 = symptomList(hospital.patients[2].symptoms)
 
+//______________________________________________________________________
 
-// function createList(contentArray){
-//     let newUl = document.createElement("ul")
-
-//     for(let i=0; i<contentArray.length; i++){
-//         let newLi = document.createElement("li")
-//         newLi.textContent = contentArray[i].name
-//         newUl.appendChild(newLi)
-
-//             let symptomsUl = document.createElement("ul")
-//             for(let j=0; j<contentArray[i].symptoms.length; j++){
-//                 let symptomsLi = document.createElement("li")
-//                 symptomsLi.textContent = contentArray[i].symptoms[j]
-//                 symptomsUl.appendChild(symptomsLi)
-                   
-//         }
-//         newUl.appendChild(symptomsUl)
-//     }
-//     return newUl
-// }
-
-// let listBe = createList(hospital.patients)
-// document.body.appendChild(listBe)
+//PART TWO
 
 
+
+
+//______________________________________________________________________
+
+//PART THREE
+
+console.log(hospital.patients.length)
+
+function getPatient(patientsArray){
+    let randomPatient = Math.floor(Math.random()*patientsArray.patients.length)
+
+    let randomPatientid = patientsArray.patients[randomPatient]
+
+    console.log(randomPatientid["patient id"]);
+}
+
+getPatient(hospital);
